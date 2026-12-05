@@ -1,0 +1,8 @@
+matplotlib
+pandas
+numpy
+pillow
+openpyxl
+reportlab
+rembg
+onnxruntime
